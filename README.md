@@ -1,21 +1,22 @@
-<div align="center">
-
 # Learning by Simulation
 
-**AI in Education · Simulation Design · Interactive Learning**
+<p align="center">
+  <img alt="AI in Education" src="https://img.shields.io/badge/AI%20in%20Education-5145CD?style=for-the-badge&amp;logo=openai&amp;logoColor=white">
+  <img alt="Simulation Design" src="https://img.shields.io/badge/Simulation%20Design-126F72?style=for-the-badge&amp;logo=stackblitz&amp;logoColor=white">
+  <img alt="Interactive Learning" src="https://img.shields.io/badge/Interactive%20Learning-315DB4?style=for-the-badge&amp;logo=bookstack&amp;logoColor=white">
+</p>
 
-Practice real conversations in simulated settings.
+<p align="center"><strong>Practice real conversations in simulated settings.</strong></p>
 
-</div>
+## Featured project
 
----
+> ### TeachLab AI
+> **In development**
+>
+> A conversation simulator for future teachers to practice parent–teacher meetings and reflect on their responses.
 
-## What I’m exploring
+## The learning loop
 
-- **AI role-play** for realistic conversations in education
-- **Adaptive scenarios** that respond to a learner’s choices
-- **Feedback for reflection** grounded in specific moments from the dialogue
-
-### In development · TeachLab AI
-
-An early concept for helping future teachers practice parent–teacher conversations and reflect on how they respond.
+| 💬 Practice | 🔀 Adapt | 🔍 Reflect |
+| --- | --- | --- |
+| Open a conversation with a fictional parent. | Respond as the scenario changes with your choices. | Review feedback tied to what you said and try a different response. |
