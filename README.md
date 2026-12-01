@@ -13,6 +13,17 @@
 >
 > A simulator where future teachers can rehearse difficult parent–teacher conversations and get feedback grounded in what they said.
 
+<details>
+<summary><strong>Explore a sample scenario</strong></summary>
+
+**Parent:** “My child spends most evenings on homework. Can we talk about what’s expected?”
+
+**Teacher:** “Which assignments tend to take the longest?”
+
+**Feedback:** The question narrows the problem. First, acknowledge how the long evenings are affecting the family, then agree on a next step together.
+
+</details>
+
 ## The learning loop
 
 | 💬 Practice | 🔀 Adapt | 🔍 Reflect |
