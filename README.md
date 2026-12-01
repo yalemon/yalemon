@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**yalemon/yalemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Learning by Simulation
 
-Here are some ideas to get you started:
+**AI in Education · Simulation Design · Interactive Learning**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Practice real conversations in simulated settings.
+
+</div>
+
+---
+
+## What I’m exploring
+
+- **AI role-play** for realistic conversations in education
+- **Adaptive scenarios** that respond to a learner’s choices
+- **Feedback for reflection** grounded in specific moments from the dialogue
+
+### In development · TeachLab AI
+
+An early concept for helping future teachers practice parent–teacher conversations and reflect on how they respond.
